@@ -7,7 +7,7 @@
 Summary:       Fastest brace expansion for node.js
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       1.8.2
-Release:       8%{?dist}
+Release:       9%{?dist}
 License:       MIT
 URL:           https://github.com/jonschlinkert/braces
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -46,6 +46,9 @@ cp -pr index.js package.json utils.js %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.8.2-9
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Mon Jan 16 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.8.2-8
 - Clean up
 
